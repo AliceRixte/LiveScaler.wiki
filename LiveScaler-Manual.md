@@ -14,3 +14,9 @@ The **anchor** of a transformation correspond to the note associated to the inte
 ### Base
 
 The **base** of a transformation corresponds to the number of semi-tone after which the transformation is repeated. In a vast majority of cases the base used is $12$ since it corresponds to an octave. When the base of a transformation is $12$, the same transformation is repeated at each octave. If you want your transformation to be different between $2$ octaves, you might want to set the base to $24$. If you want to use LiveScaler in a microtonal composition, like in 34-TET (let's be crazy), set the base to a multiple of $34$.
+
+### Transposition
+
+The **transposition** parameter of a transformation will add an offset to the transformation. For instance, if we transpose the C major quantisation of $2$, we obtain a transformation that first quantises the MIDI to the $C$ major scale and then transpose the result of $2$ semi-tones, obtaining a $D$ major scale.
+
+This parameter is different from the anchor in that the anchor is set *before* applying the transformation and the transposition is applied once the transformation has already been computed.
