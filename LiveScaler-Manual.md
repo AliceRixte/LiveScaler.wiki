@@ -4,7 +4,7 @@ LiveScaler allows to simultaneously transform the MIDI of all MIDI tracks. Basic
 Using a controller MIDI, a single transformation is applied to all MIDI tracks connected to LiveScaler. This allows to quickly transpose a whole song, to change it's mode (from major to minor), to quantize to some mode (C major in the example here)...
 
 This manual is organised as follow : this page gives an overview of all the features of LiveScaler. Details and technical explanations as well as more examples and practical use case are presented in these three articles : 
-[[Transformation Parameters|Transformation Parameters]], [[Custom Transformations|Custom Transformations]], [[MDI Control|MIDI Control]]
+[[Transformation Parameters|Transformation Parameters]], [[Custom Transformations|Custom Transformations]], [[MDI Control|MIDI Control]].
 
 
 ## Transformation parameters
