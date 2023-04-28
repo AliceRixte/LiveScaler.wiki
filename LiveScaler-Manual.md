@@ -31,5 +31,7 @@ The **mode** parameter of a transformation muliplies the result of this transfor
 
 LiveScaler allows to define custom transformations. These transformations allow to map all the note in a given interval to any arbitrary note. The mapping is then repeated on all the intervals so that it is defined for any note.
 
+For instance, we could map all twelve semi-tones to notes on the $C$ major scale (see the figure on the right).
+
 ## MIDI control 
 [[Detailed article|Custom Transformations]]
