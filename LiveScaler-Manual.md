@@ -1,6 +1,11 @@
 ## Presentation 
+<figure align="right">
+<img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/quantise-maj.svg" width="200" />
+    <img src="/media/cc0-images/elephant-660-480.jpg"
+         alt="Elephant at sunset">
+    <figcaption>An elephant at sunset</figcaption>
+</figure>
 
-<img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/quantise-maj.svg" width="200" align="right"/>
 LiveScaler allows to simultaneously transform the MIDI of all MIDI tracks. Basically, LiveScaler maps notes to other notes, and does so for all instruments. For instance, one can assign to all twelve semi-tone only the notes of the C major scale and do that for every octave (see the figure on the right).
 
 Using a controller MIDI, a single transformation is applied to all MIDI tracks connected to LiveScaler. This allows to quickly transpose a whole song, to change it's mode (from major to minor), to quantize to some mode (C major in the example here)...
