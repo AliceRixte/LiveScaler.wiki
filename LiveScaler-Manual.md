@@ -1,7 +1,4 @@
 ## Presentation 
-<img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/quantise-maj.svg" width="200" align="right" />
-
-
 LiveScaler allows to simultaneously transform the MIDI of all MIDI tracks. Basically, LiveScaler maps notes to other notes, and does so for all instruments. For instance, one can assign to all twelve semi-tone only the notes of the C major scale and do that for every octave (see [Custom Transformations](#custom-transformations)).
 
 Using a controller MIDI, a single transformation is applied to all MIDI tracks connected to LiveScaler. This allows to quickly transpose a whole song, to change it's mode (from major to minor), to quantize to some mode (C major in the example here)...
@@ -29,7 +26,9 @@ This parameter is different from the anchor in that the anchor is set *before* a
 The **mode** parameter of a transformation muliplies the result of this transformation by an constant. This may have a lot of interesting effects, among them switching from major to minor and reciprocally ($mode = -1$), getting a whole-tone scale ($mode = 2$) ... 
 
 ## Custom transformations
+<img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/quantise-maj.svg" width="200" align="right" />
 [[Detailed article|Custom Transformations]]
+
 
 ## MIDI control 
 [[Detailed article|Custom Transformations]]
