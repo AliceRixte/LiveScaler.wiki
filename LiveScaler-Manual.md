@@ -3,4 +3,14 @@
 <img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/quantise-maj.svg" width="200" align="right"/>
 LiveScaler allows to simultaneously transform the MIDI of all MIDI tracks. Basically, LiveScaler maps notes to other notes, and does so for all instruments. For instance, one can assign to all twelve semi-tone only the notes of the C major scale and do that for every octave (see the figure on the right).
 
+Using a controller MIDI, a single transformation is applied to all MIDI tracks connected to LiveScaler. This allows to quickly transpose a whole song, to change it's mode (from major to minor), to quantize to some mode (C major in the example here)...
 
+## Transformation parameters
+
+### Anchor
+
+The **anchor** of a transformation correspond to the note associated to the integer 0. In our example of transformation on the right the anchor is the note $C_5$. If we kept the same transformation as the one on the right but with the anchor $D_5$, the transformation would be a quantisation to the D major scale instead of the C major scale.
+
+### Base
+
+The **base** of a transformation corresponds to the number of semi-tone after which the transformation is repeated. In a vast majority of cases the base used is $12$ since it corresponds to an octave. When the base of a transformation is $12$, the same transformation is repeated at each octave. If you want your transformation to be different between $2$ octaves, you might want to set the base to $24$^. If you want to use LiveScaler in a microtonal composition, like in 34-TET (let's be crazy), set the base to a multiple of $34$.
