@@ -30,7 +30,7 @@ This parameter is different from the anchor in that the anchor is set *before* a
 The **mode** parameter of a transformation muliplies the result of this transformation by an constant. This may have a lot of interesting effects, among them switching from major to minor and reciprocally ($mode = -1$), getting a whole-tone scale ($mode = 2$) ... 
 
 ## Custom transformations
-<img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/quantise-maj.svg" width="250" align="right" />
+<img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/quantise-maj.svg" width="230" align="right" />
 
 [[Detailed article|Custom Transformations]]
 
