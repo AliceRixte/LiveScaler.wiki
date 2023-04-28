@@ -31,7 +31,9 @@ The **mode** parameter of a transformation muliplies the result of this transfor
 
 ## Custom transformations
 <img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/quantise-maj.svg" width="250" align="right" />
+
 [[Detailed article|Custom Transformations]]
+
 
 LiveScaler allows to define custom transformations. These transformations allow to map all the note in a given interval to any arbitrary note. The mapping is then repeated on all the intervals so that it is defined for any note.
 
