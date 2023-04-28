@@ -39,7 +39,9 @@ LiveScaler allows to define custom transformations. These transformations allow 
 
 For instance, we could map all twelve semi-tones to notes on the $C$ major scale (see the figure on the right). The same pattern will be repeated on every octave.
 
-Custom transformations can be combined with basic parameters. For instance, by choosing $D_5$ as anchor instead of $C_5$ in the transformation on the left, we get a quantisation on the $D$ major scale. 
+### Combining with parameters
+
+Custom transformations can be combined with basic parameters. For instance, by choosing $D_5$ as anchor instead of $C_5$ in the transformation on the left, we get a quantisation on the $D$ major scale. Transposing of $2$ semi-tones would *first* quantize the MIDI to the $C$ major scale and *then* transpose it to $D$ major. Using $mode = -1$ would first quantize to  the $C$ major scale and then transform it  a phrygian $E$ scale. 
 
 ## MIDI control 
 [[Detailed article|MIDI Control]]
