@@ -21,3 +21,7 @@ The **base** of a transformation corresponds to the number of semi-tone after wh
 The **transposition** parameter of a transformation will add an offset to the transformation. For instance, if we transpose the C major quantisation of $2$, we obtain a transformation that first quantises the MIDI to the $C$ major scale and then transpose the result of $2$ semi-tones, obtaining a $D$ major scale.
 
 This parameter is different from the anchor in that the anchor is set *before* applying the transformation and the transposition is applied once the transformation has already been computed.
+
+### Mode
+[[More details|Mode]]
+The **mode** parameter of a transformation muliplies the result of this transformation by an constant. This may have a lot of interesting effects, among them switching from major to minor and reciprocally ($mode = -1$), getting a whole-tone scale ($mode = 2$) ... 
