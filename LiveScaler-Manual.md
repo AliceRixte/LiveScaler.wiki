@@ -13,4 +13,4 @@ The **anchor** of a transformation correspond to the note associated to the inte
 
 ### Base
 
-The **base** of a transformation corresponds to the number of semi-tone after which the transformation is repeated. In a vast majority of cases the base used is $12$ since it corresponds to an octave. When the base of a transformation is $12$, the same transformation is repeated at each octave. If you want your transformation to be different between $2$ octaves, you might want to set the base to $24$^. If you want to use LiveScaler in a microtonal composition, like in 34-TET (let's be crazy), set the base to a multiple of $34$.
+The **base** of a transformation corresponds to the number of semi-tone after which the transformation is repeated. In a vast majority of cases the base used is $12$ since it corresponds to an octave. When the base of a transformation is $12$, the same transformation is repeated at each octave. If you want your transformation to be different between $2$ octaves, you might want to set the base to $24$. If you want to use LiveScaler in a microtonal composition, like in 34-TET (let's be crazy), set the base to a multiple of $34$.
