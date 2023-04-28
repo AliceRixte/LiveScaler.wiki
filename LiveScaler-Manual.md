@@ -8,6 +8,8 @@ Using a controller MIDI, a single transformation is applied to all MIDI tracks c
 
 ## Transformation parameters
 
+[[Detailed article|Transformation Parameters]]
+
 ### Anchor
 
 The **anchor** of a transformation correspond to the note associated to the integer 0. In our example of transformation on the right the anchor is the note $C_5$. If we kept the same transformation as the one on the right but with the anchor $D_5$, the transformation would be a quantisation to the D major scale instead of the C major scale.
@@ -23,5 +25,5 @@ The **transposition** parameter of a transformation will add an offset to the tr
 This parameter is different from the anchor in that the anchor is set *before* applying the transformation and the transposition is applied once the transformation has already been computed.
 
 ### Mode
-[[More details|Mode]]
+
 The **mode** parameter of a transformation muliplies the result of this transformation by an constant. This may have a lot of interesting effects, among them switching from major to minor and reciprocally ($mode = -1$), getting a whole-tone scale ($mode = 2$) ... 
