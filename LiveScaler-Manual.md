@@ -3,4 +3,4 @@ LiveScaler allows to simultaneously transform the MIDI of all MIDI tracks. Basic
 
 ![Architecture of LiveScaler]()
 
-<img src="./doc/images/architecture-LS-en.svg">
+<img src="./images/architecture-LS-en.svg">
