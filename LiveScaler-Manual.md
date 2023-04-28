@@ -30,3 +30,6 @@ The **mode** parameter of a transformation muliplies the result of this transfor
 
 ## Custom transformations
 [[Detailed article|Custom Transformations]]
+
+## MIDI control 
+[[Detailed article|Custom Transformations]]
