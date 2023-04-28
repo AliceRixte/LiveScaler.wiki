@@ -37,5 +37,7 @@ LiveScaler allows to define custom transformations. These transformations allow 
 
 For instance, we could map all twelve semi-tones to notes on the $C$ major scale (see the figure on the right). The same pattern will be repeated on every octave.
 
+Custom transformations can be combined with basic parameters.  
+
 ## MIDI control 
 [[Detailed article|MIDI Control]]
