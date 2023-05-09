@@ -13,7 +13,7 @@ Here are the steps to follow to use LiveScaler in your Ableton Live set :
 1. Create a new MIDI track.
 1. Load a unique instance of LiveScaler-Conductor on this track.
 1. For each MIDI track that you want to control, load an instance of LiveScaler-Instrument. This instance should be placed just before the synth/sampler, i.e. *after* any eventual MIDI effect (arpeggiator, etc.) that you might want to use for this track.
-1. Try to play with the ** Transp ** and ** Mult ** parameters, this should transpose and change the mode of the tracks with LiveScaler-Instrument on them.
+1. Try to play with the **Transp** and **Mult** parameters, this should transpose and change the mode of the tracks with LiveScaler-Instrument on them.
 1. Use a MIDI controller to send MIDI to the LiveScaler-Conductor track. For instance, try to play notes from $C_3$ to $B_3$, this should transpose the tracks with LiveScaler-Instrument on them.
 
 Example : let's suppose you have a basic project with 3 tracks : an audio drum loop, a bass synth and a piano sampler playing some chords. Add an instance of LiveScaler-Instrument before the bass synth and the piano. The drum loop will not be impacted by LiveScaler.
