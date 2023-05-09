@@ -1,5 +1,5 @@
 ## Presentation 
-LiveScaler allows to simultaneously transform the MIDI of all MIDI tracks. Basically, LiveScaler maps notes to other notes, and does so for all the instruments of the session. For instance, one can assign to all twelve semi-tone only the notes of the C major scale and do that for every octave (see [Custom Transformations](#custom-transformations)).
+LiveScaler allows to simultaneously transform the MIDI of all MIDI tracks. Basically, LiveScaler maps notes to other notes, and does so for all the instruments of the session. For instance, one can assign to all twelve semi-tone only the notes of the $C$ major scale and do that for every octave (see [Custom Transformations](#custom-transformations)).
 
 Using a controller MIDI, a single transformation is applied to all MIDI tracks connected to LiveScaler. This allows to quickly transpose a whole song, to change it's mode (from major to minor), to quantize to some mode ($C$ major in the example here)...
 
@@ -26,11 +26,11 @@ Example : let's suppose you have a basic project with 3 tracks : an audio drum l
 
 ### Anchor
 
-The **anchor** of a transformation correspond to the note associated to the integer 0. In our example of transformation on the right the anchor is the note $C_5$. If we kept the same transformation as the one on the right but with the anchor $D_5$, the transformation would be a quantisation to the $D$ major scale instead of the $C$ major scale.
+The **anchor** of a transformation correspond to the note associated to the integer $0$. In our example of transformation on the right the anchor is the note $C_5$. If we kept the same transformation as the one on the right but with the anchor $D_5$, the transformation would be a quantisation to the $D$ major scale instead of the $C$ major scale.
 
 ### Base
 
-The **base** of a transformation corresponds to the number of semi-tone after which the transformation is repeated. In a vast majority of cases the base used is $12$ since it corresponds to an octave. When the base of a transformation is $12$, the same transformation is repeated at each octave. If you want your transformation to be different between $2$ octaves, you might want to set the base to $24$. If you want to use LiveScaler in a microtonal composition, like in 34-TET (let's be crazy), set the base to a multiple of $34$.
+The **base** of a transformation corresponds to the number of semi-tone after which the transformation is repeated. In a vast majority of cases the base used is $12$ since it corresponds to an octave. When the base of a transformation is $12$, the same transformation is repeated at each octave. If you want your transformation to be different between $2$ octaves, you might want to set the base to $24$. If you want to use LiveScaler in a microtonal composition, like in $34-TET$ (let's be completely crazy), set the base to a multiple of $34$.
 
 ### Transposition
 
@@ -54,7 +54,7 @@ For instance, we could map all twelve semi-tones to notes on the $C$ major scale
 
 ### Combining with parameters
 
-Custom transformations can be combined with basic parameters. For instance, by choosing $D_5$ as anchor instead of $C_5$ in the transformation on the left, we get a quantisation on the $D$ major scale. Transposing of $2$ semi-tones would *first* quantize the MIDI to the $C$ major scale and *then* transpose it to $D$ major. Using $mode = -1$ would first quantize to  the $C$ major scale and then transform it  a phrygian $E$ scale.  Changing the base would lead to surprising but potentially interesting results.
+Custom transformations can be combined with basic parameters. For instance, by choosing $D_5$ as anchor instead of $C_5$ in the transformation on the left, we get a quantisation on the $D$ major scale. Transposing of $2$ semi-tones would *first* quantize the MIDI to the $C$ major scale and *then* transpose it to $D$ major. Using $mode = -1$ would first quantize to the $C$ major scale and then transform it to a phrygian $E$ scale.  Changing the base would lead to surprising but potentially interesting results.
 
 ## MIDI control 
 [[Detailed article|MIDI Control]]
