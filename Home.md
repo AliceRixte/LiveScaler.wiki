@@ -6,7 +6,7 @@ Using a controller MIDI, a single transformation is applied to all MIDI tracks c
 This manual is organised as follow : this page gives an overview of all the features of LiveScaler. Details and technical explanations as well as more examples and practical use case are presented in these three articles : 
 [[Transformation Parameters|Transformation Parameters]], [[Custom Transformations|Custom Transformations]], [[MDI Control|MIDI Control]].
 
-## Workflow
+## First steps
 
 Here are the steps to follow to use LiveScaler in your Ableton Live set : 
 
