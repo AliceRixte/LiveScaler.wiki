@@ -1,12 +1,18 @@
 ## Presentation 
 LiveScaler allows to simultaneously transform the MIDI of all MIDI tracks. Basically, LiveScaler maps notes to other notes, and does so for all the instruments of the session. For instance, one can assign to all twelve semi-tone only the notes of the C major scale and do that for every octave (see [Custom Transformations](#custom-transformations)).
 
-Using a controller MIDI, a single transformation is applied to all MIDI tracks connected to LiveScaler. This allows to quickly transpose a whole song, to change it's mode (from major to minor), to quantize to some mode (C major in the example here)...
+Using a controller MIDI, a single transformation is applied to all MIDI tracks connected to LiveScaler. This allows to quickly transpose a whole song, to change it's mode (from major to minor), to quantize to some mode ($C$ major in the example here)...
 
 This manual is organised as follow : this page gives an overview of all the features of LiveScaler. Details and technical explanations as well as more examples and practical use case are presented in these three articles : 
 [[Transformation Parameters|Transformation Parameters]], [[Custom Transformations|Custom Transformations]], [[MDI Control|MIDI Control]].
 
-## Overview
+## Workflow
+
+Here are the steps to follow to use LiveScaler in your Ableton Live set : 
+
+1. Create a new MIDI track.
+1. Load a unique instance of LiveScaler-Conductor on this track.
+1. For each MIDI track that you want to control, load an instance of LiveScaler-Instrument. This instance should be placed just before the synth/sampler, i.e. *after* any eventual MIDI effect (arpeggiator, etc.) that you might want to use for this track.
 
 ## Transformation parameters
 
@@ -16,7 +22,7 @@ This manual is organised as follow : this page gives an overview of all the feat
 
 ### Anchor
 
-The **anchor** of a transformation correspond to the note associated to the integer 0. In our example of transformation on the right the anchor is the note $C_5$. If we kept the same transformation as the one on the right but with the anchor $D_5$, the transformation would be a quantisation to the D major scale instead of the C major scale.
+The **anchor** of a transformation correspond to the note associated to the integer 0. In our example of transformation on the right the anchor is the note $C_5$. If we kept the same transformation as the one on the right but with the anchor $D_5$, the transformation would be a quantisation to the $D$ major scale instead of the $C$ major scale.
 
 ### Base
 
