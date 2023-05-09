@@ -58,3 +58,9 @@ Custom transformations can be combined with basic parameters. For instance, by c
 
 ## MIDI control 
 [[Detailed article|MIDI Control]]
+LiveScaler can be controlled with any MIDI controller. Each MIDI note can be related to any feature of LiveScaler, depending on the mapping you decide to use. For now, there is only one default MIDI mapping that was initally designed for a 4x4 pads controller. If you created a new mapping, I'd love to add it to LiveScaler ! To send it to me, please [[create an issue|https://github.com/autonym8/LiveScaler/issues]] on Github, it'll be appreciated a lot.
+
+LiveScaler works in a similar way to a computer keyboard. On a computer keyboard, letters are triggered immediatly, some modifiers like Control or Alt must be hold and some modifiers like Capslock are toggled. Similarly, in LiveScaler, there are $3$ types of controls : 
+1. **Triggers** : Notes that immediately trigger a transformation.
+1. **Hold modifiers** : Modifiers that you need to hold to impact the transformation being played.
+1. **Toggle modifiers** :  Modifiers that can be toggled on or off that will impact all triggers
