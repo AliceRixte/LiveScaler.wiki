@@ -1,14 +1,19 @@
-## Presentation 
+# Overview of LiveScaler
+
+Welcome to the operator's manual of LiveScaler
+
+## Presentation
+
 LiveScaler allows to simultaneously transform the MIDI of all MIDI tracks. Basically, LiveScaler maps notes to other notes, and does so for all the instruments of the session. For instance, one can assign to all twelve semi-tone only the notes of the $C$ major scale and do that for every octave (see [Custom Transformations](#custom-transformations)).
 
 Using a controller MIDI, a single transformation is applied to all MIDI tracks connected to LiveScaler. This allows to quickly transpose a whole song, to change it's mode (from major to minor), to quantize to some mode ($C$ major in the example here)...
 
-This manual is organised as follow : this page gives an overview of all the features of LiveScaler. Details and technical explanations as well as more examples and practical use case are presented in these three articles : 
+This manual is organised as follow : this page gives an overview of all the features of LiveScaler. Details and technical explanations as well as more examples and practical use case are presented in these three articles :
 [[Transformation Parameters]], [[Custom Transformations]], [[MIDI Control]].
 
 ## First steps
 
-Here are the steps to follow to use LiveScaler in your Ableton Live set : 
+Here are the steps to follow to use LiveScaler in your Ableton Live set :
 
 1. Create a new MIDI track.
 1. Load a unique instance of LiveScaler-Conductor on this track.
@@ -21,8 +26,6 @@ Example : let's suppose you have a basic project with 3 tracks : an audio drum l
 ## Transformation parameters
 
 [[Detailed article|Transformation Parameters]]
-
-
 
 ### Anchor
 
@@ -40,13 +43,13 @@ This parameter is different from the anchor in that the anchor is set *before* a
 
 ### Mode
 
-The **mode** parameter of a transformation muliplies the result of this transformation by an constant. This may have a lot of interesting effects, among them switching from major to minor and reciprocally ($mode = -1$), getting a whole-tone scale ($mode = 2$) ... 
+The **mode** parameter of a transformation muliplies the result of this transformation by an constant. This may have a lot of interesting effects, among them switching from major to minor and reciprocally ($mode = -1$), getting a whole-tone scale ($mode = 2$) ...
 
 ## Custom transformations
+
 <img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/quantise-maj.svg" width="230" align="right" />
 
 [[Detailed article|Custom Transformations]]
-
 
 LiveScaler allows to define custom transformations. These transformations allow to map all the note in a given interval to any arbitrary note. The mapping is then repeated on all the intervals so that it is defined for any note.
 
@@ -56,11 +59,15 @@ For instance, we could map all twelve semi-tones to notes on the $C$ major scale
 
 Custom transformations can be combined with basic parameters. For instance, by choosing $D_5$ as anchor instead of $C_5$ in the transformation on the left, we get a quantisation on the $D$ major scale. Transposing of $2$ semi-tones would *first* quantize the MIDI to the $C$ major scale and *then* transpose it to $D$ major. Using $mode = -1$ would first quantize to the $C$ major scale and then transform it to a phrygian $E$ scale.  Changing the base would lead to surprising but potentially interesting results.
 
-## MIDI control 
-[[Detailed article|MIDI Control]]
-LiveScaler can be controlled with any MIDI controller. Each MIDI note can be related to any feature of LiveScaler, depending on the mapping you decide to use. For now, there is only one default MIDI mapping that was initally designed for a 4x4 pads controller. If you created a new mapping, I'd love to add it to LiveScaler ! To send it to me, please [[create an issue|https://github.com/autonym8/LiveScaler/issues]] on Github, it'll be appreciated a lot.
+## MIDI control
 
-LiveScaler works in a similar way to a computer keyboard. On a computer keyboard, letters are triggered immediatly, some modifiers like Control or Alt must be hold and some modifiers like Capslock are toggled. Similarly, in LiveScaler, there are $3$ types of controls : 
-1. **Triggers** : Notes that immediately trigger a transformation.
-1. **Hold modifiers** : Modifiers that you need to hold to impact the transformation being played.
-1. **Toggle modifiers** :  Modifiers that can be toggled on or off that will impact all triggers
+[[Detailed article|MIDI Control]]
+
+LiveScaler can be controlled by any MIDI controller. Each MIDI note can be related to any feature of LiveScaler, depending on the mapping you decide to use. For now, there are two main mappings :
+
+1. A mapping for a 4x4 pad controller, it was initially designed to be used with Atom by Presonus.
+1. An experimental mapping for a MIDI keyboard, which still has to be improved.
+
+If you created a new mapping, I'd love to add it to LiveScaler ! To send it to me, please [[create an issue|https://github.com/autonym8/LiveScaler/issues]] on Github, it'll be appreciated a lot.
+
+The following figure illustrates the mapping for a 4x4 pads grid. The two central columns correspond to transformations : for instance, with a $C$ anchor, applying $I,ii,iii,IV,V,vi,vii$ to a $C$ major chord will respectively transform it to a $C,Dm,Em,F,G,Am,Bm$ chord. The column on the left allows to modulate, to transpose of $1$ semitone and to navigate threw a history of previous transforms. The column on the right focuses on modifying the `mult`parameter.
