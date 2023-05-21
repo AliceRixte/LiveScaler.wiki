@@ -1,6 +1,6 @@
 # MIDI Control of LiveScaler
 
-This article focuses on using a MIDI controller to pilot LiveScaler. We will first give a detailed description of the $2$ mappings already provided with LiveScaler : the firs one made for a [4x4 pads|#4x4-pads](#4x4-pads) controller, and the second one for a [standard MIDI keyboard](#MIDI-keyboard). Then we will detail how you can create your own custom mapping.
+This article focuses on using a MIDI controller to pilot LiveScaler. We will first give a detailed description of the $2$ mappings already provided with LiveScaler : the firs one made for a [4x4 pads](#4x4-pads) controller, and the second one for a [standard MIDI keyboard](#MIDI-keyboard). Then we will detail how you can create your own custom mapping.
 
 ## Provided mappings
 
