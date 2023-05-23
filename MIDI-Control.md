@@ -8,7 +8,7 @@ For now, LiveScaler comes with only two default mappings. Feel free to submit yo
 
 ### 4x4 pads
 
-<img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/Pads-config.svg" width="230" align="right" />
+<img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/Pads-config.svg" width="500" align="right" />
 
 ### MIDI keyboard
 
