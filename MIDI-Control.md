@@ -8,7 +8,7 @@ For now, LiveScaler comes with only two default mappings. Feel free to submit yo
 
 ### 4x4 pads
 
-<img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/Pads-config.svg" width="60%"/>
+<img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/Pads-config.svg" width="60%" align="center"/>
  
 * $I,ii,iii,IV,V,vi,vii$ : the 2 central columns allow to trigger the transformations that send a major scale which tonic is equal to the anchor to the corresponding degree. For instance, if the anchor is $C$, a $C$ major chord will be transformed respectively to $C, Dm, Em, F, G Am, Bm$.
 * $Hist$ : LiveScaler keeps a history of previous transformations. It works on the same principle as a standard software history : $--$ + $Hist$ is the equivalent of $Ctrl/Cmd$ + $Z$ and $++$ + $Hist$ is the equivalent of $Ctrl/Cmd$ + $Y$. To trigger the previous transform, hold $--$ and then trigger it by playing $Hist$. Combining $--$ with $2$,$3$ and $4$ allow to trigger older transforms (respectively jumps of $-2$,  $-3$ and $-4$ in the history). Combining $Hist$ with $++$ allows to come back in the history.
