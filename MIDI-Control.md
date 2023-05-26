@@ -20,7 +20,7 @@ For now, LiveScaler comes with only two default mappings. Feel free to submit yo
 * $++$ , $--$: Combining $++$ (resp. $--$) with one of the transformations of the central columns will transpose this transformation of one semi-tone (resp. $-1$ semi-tone).
 * $M\leftrightarrow m$ : Combining $M\leftrightarrow m$ with one of the transformations of the central columns allows to get the minor or major version of this transformation. For instance, $M\leftrightarrow m 
  I$ will trigger the transformation $i$. Similarly, combinint $M\leftrightarrow m$ with $ii$, $iii$, $IV$, $V$,$vi$, $vii$ will trigger respectively the transformations $II$, $III$, $iv$, $v$, $VI$, $VII$. 
-* $2$, $3$, $4$ : Combining $2$, $ 3$, $4$ with a transformation will multiply the $mult$ parameter of this transformation by $2$, $3$ or $4$. This allows to reach modes of limited transpositions.
+* $2$, $3$, $4$ : Combining $2$, $3$, $4$ with a transformation will multiply the $mult$ parameter of this transformation by $2$, $3$ or $4$. This allows to reach modes of limited transpositions.
 * $Mod$ : Combining $Mod$ wit a transformation tells LiveScaler that we want to modulate in this new transformation. This allows for instance to change the tonality.
 
 
