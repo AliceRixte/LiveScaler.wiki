@@ -15,12 +15,13 @@ For now, LiveScaler comes with only two default mappings. Feel free to submit yo
 * $I,ii,iii,IV,V,vi,vii$ : the 2 central columns allow to trigger the transformations that send a major scale which tonic is equal to the anchor to the corresponding degree. For instance, if the anchor is $C$, a $C$ major chord will be transformed respectively to $C, Dm, Em, F, G Am, Bm$.
 * $Hist$ : LiveScaler keeps a history of previous transformations. It works on the same principle as a standard software history : $--$ + $Hist$ is the equivalent of $Ctrl/Cmd$ + $Z$ and $++$ + $Hist$ is the equivalent of $Ctrl/Cmd$ + $Y$. 
 
-  * $--$ + $Hist$ : To trigger the previous transform, hold $--$ and then trigger it by playing $Hist$. Combining $--$ with $2$, $3$ and $4$ allow to trigger older transforms (respectively jumps of $-2$,  $-3$ and $-4$ in the history). Combining $Hist$ with $++$ allows to come back in the history.
+  * $--$ + $Hist$ : To trigger the previous transform, hold $--$ and then trigger it by playing $Hist$. Combining $--$ with $2$, $3$ and $4$ allow to trigger older transforms (respectively jumps of $-2$,  $-3$ and $-4$ in the history). 
+  * $++$ + $Hist$ : This behaves in a similar way to $--$+ $Hist$, except it allows to advance in the history (like $Ctrl$ + $Y$).
 * $++$ , $--$: Combining $++$ (resp. $--$) with one of the transformations of the central columns will transpose this transformation of one semi-tone (resp. $-1$ semi-tone).
 * $M\leftrightarrow m$ : Combining $M\leftrightarrow m$ with one of the transformations of the central columns allows to get the minor or major version of this transformation. For instance, $M\leftrightarrow m 
  I$ will trigger the transformation $i$. Similarly, combinint $M\leftrightarrow m$ with $ii$, $iii$, $IV$, $V$,$vi$, $vii$ will trigger respectively the transformations $II$, $III$, $iv$, $v$, $VI$, $VII$. 
-* \LStwo, \LSthree, \LSfour : applique $\mu = 2\mu$ (resp. $\mu = 3\mu$, $\mu = 4\mu$). On obtient ainsi les modes à transposition limitée décrits précédemment.
-* \LSMod : en combinant \LSMod avec une des transformations, on indique à LiveScaler qu'on souhaite moduler l'harmonie de notre morceau vers cette nouvelle gamme. 
+* $2$, $3$, $4$ : Combining $2$, $ 3$, $4$ with a transformation will multiply the $mult$ parameter of this transformation by $2$, $3$ or $4$. This allows to reach modes of limited transpositions.
+* $Mod$ : Combining $Mod$ wit a transformation tells LiveScaler that we want to modulate in this new transformation. This allows for instance to change the tonality.
 
 
 ### MIDI keyboard
