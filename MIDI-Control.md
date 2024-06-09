@@ -4,9 +4,12 @@ This article focuses on using a MIDI controller to pilot LiveScaler. We will fir
 
 ## Provided mappings
 
-For now, LiveScaler comes with only two default mappings. Feel free to submit your own custom mapping on this Github to share it with others !
+For now, LiveScaler comes with three mappings. Feel free to submit your own custom mapping on this Github to share it with others !
 
 ### 4x4 pads
+
+
+In this mapping, the lower left corner of the 4x4 pads must correspond to the middle $C$ (which correspond to $60$, i.e. $C4$ in MIDI).
 
 <p align="center">
 <img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/Pads-config.svg" width="60%"/>
@@ -23,6 +26,9 @@ For now, LiveScaler comes with only two default mappings. Feel free to submit yo
 * $2$, $3$, $4$ : Combining $2$, $3$, $4$ with a transformation will multiply the $mult$ parameter of this transformation by $2$, $3$ or $4$. This allows to reach modes of limited transpositions.
 * $Mod$ : Combining $Mod$ wit a transformation tells LiveScaler that we want to modulate in this new transformation. This allows for instance to change the tonality.
 
+### 4x4 pads - Custom
+
+This mapping allows to be able to send any transformation with LiveScaler to the cost of having to hit more keys. 
 
 ### MIDI keyboard
 
