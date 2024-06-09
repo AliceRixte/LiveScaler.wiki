@@ -80,6 +80,20 @@ The current MIDI keyboard mapping is mapped as follow :
   * G3 : `Custom 5`
   * A3 : `Custom 6`
   * B3 : `Custom 7`
+* C4 - B4 : Affine scales.
+  * C4 : `I`
+  * C#4 : $++$ + `I`
+  * D4 : `ii`
+  * D#4 : $++$ + `ii`
+  * E4 : `iii`
+  * F4 : `IV`
+  * F#4 : $++$ + `IV`
+  * G4 : `V`
+  * G#4 : $++$ + `V`
+  * A4 : `vi`
+  * A#4 : $++$ + `vi`
+  * B4 : `vii`
+
  
 
 
