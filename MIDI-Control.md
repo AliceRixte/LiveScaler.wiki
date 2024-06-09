@@ -37,7 +37,7 @@ Like the 4x4 pads mapping, the lower left corner must correspond to the middle $
 
 In this mapping, the $4$ pads to the top allow to switch between Transposition, Anchor, Multiplicator and Custom. Hitting these pads do nothing to the MIDI, but allow change the input mode. The LiveScaler-Conductor GUI provides some feedback to whhich mode is currently activated.
 
-The three rows below allow to specify the coefficient for the current selected mode. The coeddicient in the figure from above hold only for the Transposition, Anchor and Custom modes. For Anchor, $0$ correspond to $C$, $$ corresponds to C#, and so on. The custom number correspond to the custom file selected in the drop down menu within the LiveScaler-Conductor GUI.
+The three rows below allow to specify the coefficient for the current selected mode. The coeddicient in the figure from above hold only for the Transposition, Anchor and Custom modes. For Anchor, $0$ correspond to $C$, $1$ corresponds to C#, and so on. The custom number correspond to the custom file selected in the drop down menu within the LiveScaler-Conductor GUI.
 
 There is one exception for multiplicators : when the Mult mode is activated, here is how the three lower rows are organised : 
 
