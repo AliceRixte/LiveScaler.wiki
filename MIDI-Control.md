@@ -71,7 +71,16 @@ The current MIDI keyboard mapping is mapped as follow :
   * : $M\leftrightarrow m$ (this is here twice on the white keys as it is often used)
   * F#2, G#2, A#2 : Mod (this is here three times on the black keys as it is often used)
   * F2, G2 : Nothing mapped to avoid mistakes
-* C3 - B3 : Custom scales (notice that `custom 0` always bypasses the custom track system, use this if you don't want to use custom scale)
+* C3 - B3 : Custom scales. All the black keys are set to  `custom 0` (which always bypasses the custom track system, use this if you don't want to use custom scale). The white keys are set to custom from $1$ to $7$. This was made to be used with the mode custom maps provided with LiveScaler (i.e. `I ionian`, `ii dorian`, and so on ...)
+  * C#3, D#3, F#3, G#3, A#3 : `Custom 0`
+  * C3 : `Custom 1`
+  * D3 : `Custom 2`
+  * E3 : `Custom 3`
+  * F3 : `Custom 4`
+  * G3 : `Custom 5`
+  * A3 : `Custom 6`
+  * B3 : `Custom 7`
+ 
 
 
 
