@@ -47,6 +47,24 @@ There is one exception for multiplicators : when the Mult mode is activated, her
 
 ### MIDI keyboard
 
+The current MIDI keyboard mapping is mapped as follow :
+
+* C1 - C2 : Multiplier holders : hold the key in combination with other transform to use the associated multiplier : 
+  * C1 : Mult 0
+  * C1 : Mult 0
+  * C1 : Mult 0
+  * C1 : Mult 0
+  * C1 : Mult 0
+  * C1 : Mult 0
+  * C1 : Mult 0
+  * C1 : Mult 0
+  * C1 : Mult 0
+  * C1 : Mult 0
+  * C1 : Mult 0
+  * C1 : Mult 0
+
+
+
 ## Custom mappings
 
 You can create your own custom mapping for any MIDI controller you own by creating a new `.txt`file in LiveScaler's `mappings` subfolder. A good starting point is to use the existing mappings as a template for your own.
