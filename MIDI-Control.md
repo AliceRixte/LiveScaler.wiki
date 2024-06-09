@@ -25,25 +25,6 @@ In this mapping, the lower left corner of the 4x4 pads must correspond to the mi
 * $2$, $3$, $4$ : Combining $2$, $3$, $4$ with a transformation will multiply the $mult$ parameter of this transformation by $2$, $3$ or $4$. This allows to reach modes of limited transpositions.
 * $Mod$ : Combining $Mod$ wit a transformation tells LiveScaler that we want to modulate in this new transformation. This allows for instance to change the tonality.
 
-### Custom - 4x4 pads
-
-This mapping allows to be able to send any transformation with LiveScaler to the cost of having to hit more keys. In practice, this is not a very intuitive mapping, but it serves as a show case of how to use the `flexible` command for custom mappings.
-
-Like the 4x4 pads mapping, the lower left corner must correspond to the middle $C$ (which correspond to $60$, i.e. $C4$ in MIDI).
-
-<p align="center">
-<img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/Pads-config-custom.svg" width="60%"/>
-</p>
-
-In this mapping, the $4$ pads to the top allow to switch between Transposition, Anchor, Multiplicator and Custom. Hitting these pads do nothing to the MIDI, but allow change the input mode. The LiveScaler-Conductor GUI provides some feedback to whhich mode is currently activated.
-
-The three rows below allow to specify the coefficient for the current selected mode. The coeddicient in the figure from above hold only for the Transposition, Anchor and Custom modes. For Anchor, $0$ correspond to $C$, $1$ corresponds to C#, and so on. The custom number correspond to the custom file selected in the drop down menu within the LiveScaler-Conductor GUI.
-
-There is one exception for multiplicators : when the Mult mode is activated, here is how the three lower rows are organised : 
-
-<p align="center">
-<img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/Pads-config-mult.svg" width="60%"/>
-</p>
 
 ### MIDI keyboard
 
@@ -94,9 +75,26 @@ The current MIDI keyboard mapping is mapped as follow :
   * A#4 : $++$ + `vi`
   * B4 : `vii`
 
- 
 
+### Custom - 4x4 pads
 
+This mapping allows to be able to send any transformation with LiveScaler to the cost of having to hit more keys. In practice, this is not a very intuitive mapping, but it serves as a show case of how to use the `flexible` command for custom mappings.
+
+Like the 4x4 pads mapping, the lower left corner must correspond to the middle $C$ (which correspond to $60$, i.e. $C4$ in MIDI).
+
+<p align="center">
+<img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/Pads-config-custom.svg" width="60%"/>
+</p>
+
+In this mapping, the $4$ pads to the top allow to switch between Transposition, Anchor, Multiplicator and Custom. Hitting these pads do nothing to the MIDI, but allow change the input mode. The LiveScaler-Conductor GUI provides some feedback to whhich mode is currently activated.
+
+The three rows below allow to specify the coefficient for the current selected mode. The coeddicient in the figure from above hold only for the Transposition, Anchor and Custom modes. For Anchor, $0$ correspond to $C$, $1$ corresponds to C#, and so on. The custom number correspond to the custom file selected in the drop down menu within the LiveScaler-Conductor GUI.
+
+There is one exception for multiplicators : when the Mult mode is activated, here is how the three lower rows are organised : 
+
+<p align="center">
+<img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/Pads-config-mult.svg" width="60%"/>
+</p>
 
 ## Custom mappings
 
