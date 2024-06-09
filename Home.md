@@ -68,6 +68,6 @@ LiveScaler can be controlled by any MIDI controller. Each MIDI note can be relat
 1. A mapping for a 4x4 pad controller, it was initially designed to be used with Atom by Presonus.
 1. An experimental mapping for a MIDI keyboard, which still has to be improved.
 
-If you created a new mapping, I'd love to add it to LiveScaler ! To send it to me, please [[create an issue|https://github.com/autonym8/LiveScaler/issues]] on Github, it'll be appreciated a lot.
+If you created a new mapping, I'd love to add it to LiveScaler ! To send it to me, please create a pull request on Github, it'll be appreciated a lot.
 
 The following figure illustrates the mapping for a 4x4 pads grid. The two central columns correspond to transformations : for instance, with a $C$ anchor, applying $I,ii,iii,IV,V,vi,vii$ to a $C$ major chord will respectively transform it to a $C,Dm,Em,F,G,Am,Bm$ chord. The column on the left allows to modulate, to transpose of $1$ semitone and to navigate threw a history of previous transforms. The column on the right focuses on modifying the `mult`parameter.
