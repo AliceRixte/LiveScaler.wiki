@@ -51,17 +51,27 @@ The current MIDI keyboard mapping is mapped as follow :
 
 * C1 - C2 : Multiplier holders : hold the key in combination with other transform to use the associated multiplier : 
   * C1 : Mult 0
-  * C1 : Mult 0
-  * C1 : Mult 0
-  * C1 : Mult 0
-  * C1 : Mult 0
-  * C1 : Mult 0
-  * C1 : Mult 0
-  * C1 : Mult 0
-  * C1 : Mult 0
-  * C1 : Mult 0
-  * C1 : Mult 0
-  * C1 : Mult 0
+  * C#1 : Mult -1
+  * D1 : Mult 1
+  * D#1 : Mult -2
+  * E1 : Mult 2
+  * F1 : Mult 3
+  * F#1 : Mult -3
+  * G1 : Mult 4
+  * G#1 : Mult -4
+  * A1 : Mult 5
+  * A#1 : Mult -5
+  * B1 : Mult 6
+  * C2 : Mult 12
+* C#2 - B2 : Miscellanious 
+  * C#2 : History : trigger previous scale
+  * D2 : Hist
+  * D#2 : History : trigger next scale
+  * E2, F2  : $M\leftrightarrow m$ 
+  * : $M\leftrightarrow m$ (this is here twice on the white keys as it is often used)
+  * F#2, G#2, A#2 : Mod (this is here three times on the black keys as it is often used)
+  * F2, G2 : Nothing mapped to avoid mistakes
+* C3 - B3 : Custom scales (notice that `custom 0` always bypasses the custom track system, use this if you don't want to use custom scale)
 
 
 
