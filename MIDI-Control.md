@@ -27,7 +27,7 @@ In this mapping, the lower left corner of the 4x4 pads must correspond to the mi
 
 ### Custom - 4x4 pads
 
-This mapping allows to be able to send any transformation with LiveScaler to the cost of having to hit more keys. 
+This mapping allows to be able to send any transformation with LiveScaler to the cost of having to hit more keys. In practice, this is not a very intuitive mapping, but it serves as a show case of how to use the `flexible` command for custom mappings.
 
 Like the 4x4 pads mapping, the lower left corner must correspond to the middle $C$ (which correspond to $60$, i.e. $C4$ in MIDI).
 
