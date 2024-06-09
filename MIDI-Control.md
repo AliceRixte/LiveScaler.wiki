@@ -8,7 +8,6 @@ For now, LiveScaler comes with three mappings. Feel free to submit your own cust
 
 ### 4x4 pads
 
-
 In this mapping, the lower left corner of the 4x4 pads must correspond to the middle $C$ (which correspond to $60$, i.e. $C4$ in MIDI).
 
 <p align="center">
@@ -22,13 +21,29 @@ In this mapping, the lower left corner of the 4x4 pads must correspond to the mi
   * $++$ + $Hist$ : This behaves in a similar way to $--$+ $Hist$, except it allows to advance in the history (like $Ctrl$ + $Y$).
 * $++$ , $--$: Combining $++$ (resp. $--$) with one of the transformations of the central columns will transpose this transformation of one semi-tone (resp. $-1$ semi-tone).
 * $M\leftrightarrow m$ : Combining $M\leftrightarrow m$ with one of the transformations of the central columns allows to get the minor or major version of this transformation. For instance, $M\leftrightarrow m 
- I$ will trigger the transformation $i$. Similarly, combinint $M\leftrightarrow m$ with $ii$, $iii$, $IV$, $V$,$vi$, $vii$ will trigger respectively the transformations $II$, $III$, $iv$, $v$, $VI$, $VII$. 
+ I$ will trigger the transformation $i$. Similarly, combining $M\leftrightarrow m$ with $ii$, $iii$, $IV$, $V$,$vi$, $vii$ will trigger respectively the transformations $II$, $III$, $iv$, $v$, $VI$, $VII$. 
 * $2$, $3$, $4$ : Combining $2$, $3$, $4$ with a transformation will multiply the $mult$ parameter of this transformation by $2$, $3$ or $4$. This allows to reach modes of limited transpositions.
 * $Mod$ : Combining $Mod$ wit a transformation tells LiveScaler that we want to modulate in this new transformation. This allows for instance to change the tonality.
 
-### 4x4 pads - Custom
+### Custom - 4x4 pads
 
 This mapping allows to be able to send any transformation with LiveScaler to the cost of having to hit more keys. 
+
+Like the 4x4 pads mapping, the lower left corner must correspond to the middle $C$ (which correspond to $60$, i.e. $C4$ in MIDI).
+
+<p align="center">
+<img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/Pads-config-custom.svg" width="60%"/>
+</p>
+
+In this mapping, the $4$ pads to the top allow to switch between Transposition, Anchor, Multiplicator and Custom. Hitting these pads do nothing to the MIDI, but allow change the input mode. The LiveScaler-Conductor GUI provides some feedback to whhich mode is currently activated.
+
+The three rows below allow to specify the coefficient for the current selected mode. The coeddicient in the figure from above hold only for the Transposition, Anchor and Custom modes. For Anchor, $0$ correspond to $C$, $1$ corresponds to $C#$, and so on. The custom number correspond to the custom file selected in the drop down menu within the LiveScaler-Conductor GUI.
+
+There is one exception for multiplicators : when the Mult mode is activated, here is how the three lower rows are organised : 
+
+<p align="center">
+<img src="https://github.com/autonym8/LiveScaler/blob/main/doc/images/Pads-config-mult.svg" width="60%"/>
+</p>
 
 ### MIDI keyboard
 
