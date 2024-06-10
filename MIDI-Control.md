@@ -28,7 +28,7 @@ In this mapping, the lower left corner of the 4x4 pads must correspond to the mi
 
 ### MIDI keyboard
 
-The current MIDI keyboard mapping is mapped as follow :
+There are two MIDI keyboard mappings, one for major scales and the other one for minor scales. They are identical except for the range C4 - B4 (see below).
 
 * C1 - C2 : Multiplier holders : hold the key in combination with other transform to use the associated multiplier : 
   * C1  : `Mult 0`
@@ -61,7 +61,7 @@ The current MIDI keyboard mapping is mapped as follow :
   * G3 : `Custom 5`
   * A3 : `Custom 6`
   * B3 : `Custom 7`
-* C4 - B4 : Affine scales.
+* C4 - B4 : Affine scales for major scales
   * C4 : `I`
   * C#4 : $++$ + `I`
   * D4 : `ii`
@@ -74,6 +74,20 @@ The current MIDI keyboard mapping is mapped as follow :
   * A4 : `vi`
   * A#4 : $++$ + `vi`
   * B4 : `vii`
+* C4 - B4 : Affine scales for minor scales
+  * C4 : `i`
+  * C#4 : $++$ + `i`
+  * D4 : `ii`
+  * D#4 : $++$ + `ii`
+  * E4 : `III`
+  * F4 : `iv`
+  * F#4 : $++$ + `iv`
+  * G4 : `v`
+  * G#4 : $++$ + `V`
+  * A4 : `vi`
+  * A#4 : $++$ + `vi`
+  * B4 : `vii`
+
 
 
 ### Custom - 4x4 pads
