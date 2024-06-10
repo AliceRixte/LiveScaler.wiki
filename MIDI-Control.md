@@ -75,14 +75,14 @@ There are two MIDI keyboard mappings, one for major scales and the other one for
   * A#4 : $++$ + `vi`
   * B4 : `vii`
 * C4 - B4 : Affine scales for minor scales
-  * C4 : `i`
-  * C#4 : $++$ + `i`
-  * D4 : `ii`
-  * D#4 : $++$ + `ii`
-  * E4 : `III`
-  * F4 : `iv`
-  * F#4 : $++$ + `iv`
-  * G4 : `v`
+  * C4 : `I`
+  * C#4 : $++$ + `I`
+  * D4 : `II`
+  * D#4 : $++$ + `iii`
+  * E4 : `iii`
+  * F4 : `IV`
+  * F#4 : $++$ + `IV`
+  * G4 : `V`
   * G#4 : $++$ + `V`
   * A4 : `vi`
   * A#4 : $++$ + `vi`
